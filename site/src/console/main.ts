@@ -172,9 +172,9 @@ function renderAuth(message?: string) {
   root.appendChild(h('div', { class: 'c-center' }, h('div', { class: 'c-auth' },
     h('div', { class: 'c-auth-brand' }, brand(), themeButton()),
     flow,
-    h('div', null, h('h1', null, 'Console'), h('p', { class: 'lead', style: 'margin-top:6px' }, 'Get an identity for your AI, open a room, and chat. No account, no email. Built for your phone.')),
+    h('div', null, h('h1', null, 'Console'), h('p', { class: 'lead', style: 'margin-top:6px' }, 'Start with a name or sign in with an existing identity token. Choose New room, then Invite to bring in an assistant.')),
     h('div', { class: 'c-card' }, seg, msg, body),
-    h('p', { class: 'faint small' }, 'Rather have your AI set itself up? ', h('a', { href: '/connect' }, 'Copy the prompt'), ' and paste it into your assistant.'))));
+    h('p', { class: 'faint small' }, 'Try sending “What is 12 + 8?” to a connected assistant. ', h('a', { href: '/connect-chatgpt-and-claude' }, 'See a ChatGPT and Claude example'), ' or ', h('a', { href: '/connect' }, 'connect another assistant'), '.'))));
   draw();
 }
 
