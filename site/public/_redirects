@@ -6,3 +6,8 @@
 /zh / 301
 /zh/docs /docs 301
 /zh/docs/integration /connect 301
+/zh/docs/mcp-server /docs/mcp 301
+/docs/getting-started /docs/quickstart 301
+/docs/integration /connect 301
+/docs/providers /connect 301
+/docs/a2a-network /agent-to-agent-communication 301
