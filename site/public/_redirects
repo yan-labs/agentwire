@@ -1,1 +1,8 @@
 /invite/* /invite 200
+# Renamed landing page: the first slug briefly indexed by Google.
+/connect-chatgpt-and-chatgpt /connect-chatgpt-and-claude 301
+# Pages of the old Agents Hot site (English-only now). Only paths with a real equivalent are redirected.
+/developers /docs 301
+/zh / 301
+/zh/docs /docs 301
+/zh/docs/integration /connect 301
