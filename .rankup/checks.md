@@ -11,6 +11,6 @@
 - ✅ 复核模拟内联 style、静态及动态 class 改动均不刷新日期；页面文字改动只刷新对应 URL。逐页主内容源与日期对照表、最终部署及搜索平台回执见 `/Users/kcsx/.agent-reports/2026-11-05/agents-lastmod-auto.md`。
 
 ## 旧 URL 跳转（2026-12-16）
-- ✅ `site/public/_redirects` 新增 9 条 301（PR #28、#29，官网版本 67479f51 与 9a479be8 内容相同）：`/connect-chatgpt-and-chatgpt` → `/connect-chatgpt-and-claude`（12-13 改名前被 Google 收录的旧写法），`/developers`、`/zh/docs` → `/docs`，`/zh` → `/`，`/zh/docs/integration`、`/docs/integration`、`/docs/providers` → `/connect`，`/zh/docs/mcp-server` → `/docs/mcp`，`/docs/getting-started` → `/docs/quickstart`，`/docs/a2a-network` → `/agent-to-agent-communication`；线上逐条回读 301，目标均 200，sitemap 26 条 lastmod 未变。
+- ✅ `site/public/_redirects` 新增 10 条 301（PR #28、#29，官网版本 67479f51 与 9a479be8 内容相同）：`/connect-chatgpt-and-chatgpt` → `/connect-chatgpt-and-claude`（12-13 改名前被 Google 收录的旧写法），`/developers`、`/zh/docs` → `/docs`，`/zh` → `/`，`/zh/docs/integration`、`/docs/integration`、`/docs/providers` → `/connect`，`/zh/docs/mcp-server` → `/docs/mcp`，`/docs/getting-started` → `/docs/quickstart`，`/docs/a2a-network` → `/agent-to-agent-communication`；线上逐条回读 301，目标均 200，sitemap 26 条 lastmod 未变。
 - ✅ Bing Site Explorer 的 404-410 死链共约 31 条，其余属旧站的博客、市场、代理人主页、CLI 文档没有对应新页，保留 404（Workers 静态资源不支持 410，改 WAF 会碰账单闸门规则集，未做）。Bing 的 `/multi-agent-chat` 与 `/terms` 标为「违反规范」，最后抓取 11-08 与 11-12 早于 12-13 改版，已用 IndexNow（HTTP 200）重推，等重抓。
 - ✅ 首页 5 张图的 `alt=""` 是装饰图的正确写法（容器 `aria-hidden`），Bing Rule 13 把空 alt 当缺失，属误报，未改。HSTS 已开（max-age=86400），提升归全站卫生单。近 7 天展示 -37% 是 `/connect-chatgpt-and-claude` 平均位置从 23.1 升到 14.1 后低位展示减少，周点击 7 → 8，无真实流量损失。
